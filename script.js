@@ -1,4 +1,4 @@
-// High Point Community Garden Club — shared script
+// High Point Community Garden Club JS
 (function () {
   // 1. Hamburger menu
   var toggle = document.getElementById('menuToggle');
