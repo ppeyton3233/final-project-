@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Illustration of raised garden beds with tomatoes, leafy greens and flowers">
+<rect width="800" height="450" fill="#eae0d5"/>
+<circle cx="640" cy="90" r="46" fill="#c6ac8f"/>
+<path d="M0 300 Q200 250 400 290 T800 280 V450 H0Z" fill="#22333b"/>
+<rect x="60" y="300" width="300" height="90" rx="6" fill="#5e503f"/>
+<rect x="440" y="300" width="300" height="90" rx="6" fill="#5e503f"/>
+<g stroke="#22333b" stroke-width="6" stroke-linecap="round">
+<path d="M110 300V220M180 300V200M250 300V225M320 300V210"/>
+<path d="M500 300V230M570 300V205M640 300V235M705 300V215"/></g>
+<g fill="#22333b"><ellipse cx="95" cy="225" rx="22" ry="11"/><ellipse cx="195" cy="205" rx="24" ry="11"/><ellipse cx="265" cy="230" rx="22" ry="11"/><ellipse cx="335" cy="215" rx="22" ry="11"/>
+<ellipse cx="515" cy="235" rx="22" ry="11"/><ellipse cx="585" cy="210" rx="24" ry="11"/><ellipse cx="655" cy="240" rx="22" ry="11"/><ellipse cx="720" cy="220" rx="22" ry="11"/></g>
+<g fill="#c6ac8f"><circle cx="180" cy="190" r="16"/><circle cx="320" cy="198" r="14"/><circle cx="570" cy="195" r="16"/><circle cx="705" cy="203" r="14"/></g>
+<g fill="#5e503f"><circle cx="180" cy="190" r="5"/><circle cx="320" cy="198" r="4"/><circle cx="570" cy="195" r="5"/><circle cx="705" cy="203" r="4"/></g>
+<rect x="0" y="390" width="800" height="60" fill="#0a0908" opacity=".12"/>
+</svg>
